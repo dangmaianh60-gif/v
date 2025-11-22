@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Nguyên tố Vanadium (V)</title>
+<style>
+body{margin:0;padding:0;font-family:Arial,sans-serif;background:#f0f8ff;color:#333;}
+header{background:linear-gradient(135deg,#3498db,#1f618d);color:white;padding:40px 20px;text-align:center;}
+header h1{margin:0;font-size:40px;}
+.container{width:90%;max-width:1000px;margin:30px auto;}
+.card{background:white;padding:20px 25px;border-radius:12px;margin-bottom:25px;box-shadow:0 4px 12px rgba(0,0,0,0.08);transition:0.3s;}
+.card:hover{transform:translateY(-4px);box-shadow:0 6px 16px rgba(0,0,0,0.12);}
+h2{margin-top:0;color:#154360;}
+button{padding:10px 15px;border:none;border-radius:6px;background:#1f618d;color:white;cursor:pointer;margin-right:10px;font-size:14px;transition:0.25s;}
+button:hover{background:#154360;}
+ul{margin-top:8px;}
+.property-table{width:100%;border-collapse:collapse;}
+.property-table td{padding:8px 10px;border-bottom:1px solid #ddd;}
+.property-table td:first-child{font-weight:600;width:40%;}
+.atom-container{display:flex;justify-content:center;align-items:center;margin-top:20px;}
+.atom{position:relative;width:460px;height:460px;}
+.nucleus{position:absolute;width:110px;height:110px;background:#154360;color:white;border-radius:50%;display:flex;justify-content:center;align-items:center;font-weight:bold;font-size:22px;top:50%;left:50%;transform:translate(-50%, -50%);box-shadow:0 0 15px rgba(0,0,0,0.4) inset;}
+.orbit{position:absolute;border:2px solid #3498db;border-radius:50%;animation:rotate linear infinite;}
+.electron{width:14px;height:14px;background:#1f618d;border-radius:50%;position:absolute;top:-7px;left:50%;transform:translateX(-50%);}
+@keyframes rotate{from{transform:rotate(0deg);}to{transform:rotate(360deg);}}
+.orbit.k{width:120px;height:120px;top:170px;left:170px;animation-duration:3s;}
+.orbit.l{width:180px;height:180px;top:140px;left:140px;animation-duration:5s;}
+.orbit.m{width:260px;height:260px;top:100px;left:100px;animation-duration:7s;}
+.orbit.n{width:340px;height:340px;top:60px;left:60px;animation-duration:9s;}
+</style>
+</head>
+<body>
+<header><h1>Nguyên tố Vanadium (V)</h1></header>
+<div class="container">
+<script>
+function speak(text,lang){ const s=new SpeechSynthesisUtterance(text); s.lang=lang; speechSynthesis.speak(s);}
+</script>
+
+<div class="card">
+<h2>Phát âm tên nguyên tố</h2>
+<button onclick="speak('vanadium','en-GB')">Anh (UK)</button>
+<button onclick="speak('vanadium','en-US')">Mỹ (US)</button>
+<button onclick="speak('va-na-đi-um','vi-VN')">Tiếng Việt</button>
+</div>
+
+<div class="card">
+<h2>Mô hình nguyên tử V (Electron động)</h2>
+<div class="atom-container">
+<div class="atom">
+<div class="nucleus">V<br>Z=23</div>
+<div class="orbit k"><div class="electron"></div><div class="electron" style="transform: rotate(180deg) translateX(60px);"></div></div>
+<div class="orbit l"><div class="electron"></div><div class="electron" style="transform: rotate(45deg) translateX(90px);"></div><div class="electron" style="transform: rotate(90deg) translateX(90px);"></div><div class="electron" style="transform: rotate(135deg) translateX(90px);"></div><div class="electron" style="transform: rotate(180deg) translateX(90px);"></div><div class="electron" style="transform: rotate(225deg) translateX(90px);"></div><div class="electron" style="transform: rotate(270deg) translateX(90px);"></div><div class="electron" style="transform: rotate(315deg) translateX(90px);"></div></div>
+<div class="orbit m"><div class="electron"></div><div class="electron" style="transform: rotate(40deg) translateX(130px);"></div><div class="electron" style="transform: rotate(80deg) translateX(130px);"></div><div class="electron" style="transform: rotate(120deg) translateX(130px);"></div><div class="electron" style="transform: rotate(160deg) translateX(130px);"></div></div>
+</div>
+</div>
+</div>
+
+<div class="card">
+<h2>Thông tin cơ bản</h2>
+<table class="property-table">
+<tr><td>Ký hiệu hóa học</td><td>V</td></tr>
+<tr><td>Tên tiếng Việt</td><td>Vanadi</td></tr>
+<tr><td>Tên tiếng Anh</td><td>Vanadium</td></tr>
+<tr><td>Phiên âm</td><td>/vəˈneɪdiəm/</td></tr>
+<tr><td>Số nguyên tử</td><td>23</td></tr>
+<tr><td>Nguyên tử khối</td><td>50.94</td></tr>
+<tr><td>Độ âm điện</td><td>1.63</td></tr>
+<tr><td>Nhóm</td><td>VB (5)</td></tr>
+<tr><td>Chu kì</td><td>4</td></tr>
+<tr><td>Cấu hình electron</td><td>[Ar] 3d³ 4s²</td></tr>
+<tr><td>Số oxi hóa</td><td>+2, +3, +4, +5</td></tr>
+</table>
+</div>
+
+<div class="card">
+<h2>Tính chất vật lý</h2>
+<ul>
+<li>Kim loại cứng, màu xám bạc.</li>
+<li>Khối lượng riêng: 6.0 g/cm³</li>
+<li>Nhiệt độ nóng chảy: 1910°C</li>
+<li>Nhiệt độ sôi: 3407°C</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>Tính chất hóa học</h2>
+<ul>
+<li>Phản ứng với halogen tạo VX₅.</li>
+<li>Phản ứng với axit tạo muối Vanadi(V).</li>
+<li>Tương tác với oxy tạo V₂O₅.</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>Ứng dụng</h2>
+<ul>
+<li>Hợp kim thép để tăng độ bền.</li>
+<li>Chất xúc tác trong sản xuất sulfuric acid.</li>
+<li>Pin vanadi (Vanadium Redox Battery).</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>Phương trình phản ứng</h2>
+<ul>
+<li>2V + 5Cl₂ → 2VCl₅</li>
+<li>V + 2HCl → VCl₂ + H₂↑</li>
+<li>4V + 5O₂ → 2V₂O₅</li>
+</ul>
+</div>
+
+</div>
+</body>
+</html>
